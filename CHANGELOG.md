@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/digitization_tasks/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([fe4df31](https://github.com/RockefellerArchiveCenter/digitization_tasks/commit/fe4df3123ffb928e6dc6de6eb7fc33a5c1bc18ba))
+* **deps:** Scheduled dependency updates ([fe4df31](https://github.com/RockefellerArchiveCenter/digitization_tasks/commit/fe4df3123ffb928e6dc6de6eb7fc33a5c1bc18ba))
+* **deps:** Scheduled dependency updates ([32fc3bb](https://github.com/RockefellerArchiveCenter/digitization_tasks/commit/32fc3bb2529dba835a9cc65d2cb0041bd6686935))
+* **deps:** Scheduled dependency updates ([32fc3bb](https://github.com/RockefellerArchiveCenter/digitization_tasks/commit/32fc3bb2529dba835a9cc65d2cb0041bd6686935))
+* **deps:** Scheduled dependency updates ([aeca28d](https://github.com/RockefellerArchiveCenter/digitization_tasks/commit/aeca28d34148df8da6504830d86b16b3fb25006f))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/digitization_tasks/compare/v1.0.6...v1.0.7) (2026-11-02)
 
 
